@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "spark-query": {
+      "command": "/Users/iairbluer/Desktop/SparkQueryMCP/venv/bin/python",
+      "args": [
+        "/Users/iairbluer/Desktop/SparkQueryMCP/main.py"
+      ],
+      "env": {
+        "JAVA_HOME": "/Library/Java/JavaVirtualMachines/openjdk-17.jdk/Contents/Home"
+      }
+    }
+  }
+}

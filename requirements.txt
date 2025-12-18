@@ -1,0 +1,10 @@
+# Spark Query MCP Server Dependencies
+
+# Apache Spark for distributed data processing and SQL queries
+pyspark>=3.5.0
+
+# Model Context Protocol SDK for building MCP servers
+mcp>=1.0.0
+
+# Optional: Py4J (usually comes with PySpark but listed for clarity)
+py4j>=0.10.9
